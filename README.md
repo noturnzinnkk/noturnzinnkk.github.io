@@ -1,5 +1,4 @@
-# constantes.github.io
-<!DOCTYPE html>
+Constantes
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
